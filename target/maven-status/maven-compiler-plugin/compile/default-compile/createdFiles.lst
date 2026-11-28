@@ -1,0 +1,9 @@
+interpreter\Numero.class
+interpreter\Multiplicacao.class
+interpreter\Adicao.class
+interpreter\Corrida.class
+interpreter\Divisao.class
+interpreter\InterpretadorExpressao.class
+interpreter\InterpretadorExpressoesAritmeticas.class
+interpreter\Taximetro.class
+interpreter\Subtracao.class
